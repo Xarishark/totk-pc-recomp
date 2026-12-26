@@ -42,7 +42,8 @@
             "Astral Chain/astralchain",
             "Astral Chain-Setup.exe",
             "Astral-Chain-Setup-x86_64.AppImage"
-        ]
+        ],
+        "opens": "game"
     },
     "config": [
         {"id": "main", "format": "ini", "file": [{"path": "{install}/Astral Chain/astralchain.ini"}]}
@@ -197,5 +198,15 @@
         "0": "ok",
         "70": "The game stopped on an error: often the graphics driver stopped answering, sometimes the PC ran out of memory. Updating the graphics driver or lowering the game resolution usually helps. astralchain.log in the logs folder says what happened.",
         "71": "The game crashed. astralchain.log in the logs folder says where; attach it when you report the problem."
+    },
+    "system": {
+        "windows": {"version": "10", "graphics": {"vulkan": "1.3"}},
+        "linux": {"graphics": {"vulkan": "1.3"}},
+        "minimum": {
+            "os": "Windows 10 or 11 on x86-64",
+            "cpu": "SSE4.2 at least",
+            "gpu": "A Vulkan 1.3 graphics card",
+            "storage": "About 14 GB for the installed folder and about 11 GB of temporary space while the update is merged"
+        }
     }
 }
